@@ -52,6 +52,7 @@ $meta_description = "A highly customisable and modular discord bot with features
             min-width: 100%;
             display: block;
             vertical-align: top;
+            z-index: -1;
         }
         .container {
             width: 100%;
