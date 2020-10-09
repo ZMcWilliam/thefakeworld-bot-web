@@ -174,10 +174,22 @@ $meta_description = "A highly customisable and modular discord bot with features
 
         .doc-option .btn {
             margin: 0;
-            padding-top: 0;
-            padding-bottom: 0;
+            padding: 0;
             text-align: center;
             text-transform: inherit;
+        }
+
+        @media screen and (max-width: 1199px) {
+            .doc-option .btn {
+                margin-left: 10px !important;
+                margin-right: 10px !important;
+            }
+        }
+        @media (max-width: 992px) {
+            .col-lg-6 {
+                padding-left: 0 !important;
+                padding-right: 0 !important;
+            }
         }
         .doc-option .card-content {
             width: 100%;
@@ -329,7 +341,7 @@ $meta_description = "A highly customisable and modular discord bot with features
                                     // if ($category["lock"] == "keyword") { if ((isset($_GET["hlock"]) ? $_GET["hlock"] : "") != $category["lockmsg"]) { $show = 0; } } 
                                     
                                     if ($show == 1) {
-                                        echo '<div class="col-sm-12 col-md-12 col-lg-6 col-xl-2 d-flex mx-auto align-items-stretch doc-option" style="padding: 0">';
+                                        echo '<div class="col-12 col-sm-6 col-md-4 col-lg-4 col-xl-2 d-flex mx-auto align-items-stretch doc-option" style="padding: 0">';
                                         echo '<button type="button" class="card btn ' . ($i == 1 ? "active" : "") . '" style="margin-bottom: 40px;" onclick="changeDoc(\'' . $category["name"] . '\')" id="dselect-' . $category["name"] . '">';
                                             echo '<div class="card-content">';
                                                 // echo "<img src='https://cdn.discordapp.com/emojis/" . $category["emoji"] . "?v=1' class='img-fluid doc-img' onerror='this.onerror=null; this.style.display=\"none\"'>";
@@ -352,7 +364,7 @@ $meta_description = "A highly customisable and modular discord bot with features
                             
                             if ($show == 1) {
                                 echo '<div class="container doc mx-auto" id="dsect-' . $category["name"] . '" style="' . ($i != 1 ? "display: none" : "") . '">';
-    					            echo '<div class="row">';
+    					            echo '<div class="row" style="padding-left: 15px">';
                                         echo '<div class="col-sm-12 col-md-12 col-lg-6 col-xl-3 mx-auto">';
                                             echo '<div class="row">';
                                                 echo '<div class="card" style="margin-bottom: 40px;">';
@@ -368,8 +380,8 @@ $meta_description = "A highly customisable and modular discord bot with features
                                                     echo '<div class="card-content">';
                                                         echo '<h1 class="cmd-title">Sub Commands</h1>';
                                                         echo '<div class="row">';
-                                                            echo '<div class="col-6"><a class="doc-contents sub-option-show sub-active" onclick="toggleSub(\'on\');"><i class="far fa-check-circle" style="font-size: 16px;"></i><div class="px-3">Show</div></a></div>';
-                                                            echo '<div class="col-6"><a class="doc-contents sub-option-hide" onclick="toggleSub(\'off\');"><i class="far fa-circle" style="font-size: 16px;"></i><div class="px-3">Hide</div></a></div>';
+                                                            echo '<div class="col-12 col-xl-6"><a class="doc-contents sub-option-show sub-active" onclick="toggleSub(\'on\');"><i class="far fa-check-circle" style="font-size: 16px;"></i><div class="px-3">Show</div></a></div>';
+                                                            echo '<div class="col-12 col-xl-6"><a class="doc-contents sub-option-hide" onclick="toggleSub(\'off\');"><i class="far fa-circle" style="font-size: 16px;"></i><div class="px-3">Hide</div></a></div>';
                                                         echo '</div>';
                                                     echo '</div>';
                                                 echo '</div>';
@@ -390,7 +402,7 @@ $meta_description = "A highly customisable and modular discord bot with features
                                                         echo "<img src='https://cdn.discordapp.com/emojis/" . $cmd["help"]["PSTR"]["emote"] . "?v=1' class='align-top' style='float: right; width: 25px' onerror='this.onerror=null; this.style.display=\"none\"' data-toggle='tooltip' data-placement='bottom' title='Access: " . $cmd["help"]["PSTR"]["name"] . "'></h1>";
                                                     echo '</div>';
                                                     echo '<div class="row">';
-                                                        echo '<div class="col-6" style="padding-right: 0">';
+                                                        echo '<div class="col-12 col-xl-6" style="padding-right: 0">';
                                                             echo '<div class="card-content card-description cmd-desc">';
                                                                 echo $cmd["help"]["DDOC"];
                                                             echo '</div>';
@@ -407,7 +419,7 @@ $meta_description = "A highly customisable and modular discord bot with features
                                                                 echo "</p>";
                                                             echo '</div>';
                                                         echo '</div>';
-                                                        echo '<div class="col-6">';
+                                                        echo '<div class="col-12 col-xl-6">';
                                                             if ($cmd["help"]["ALAS"] != []) {
                                                                 echo '<div class="card-content card-description cmd-desc">';
                                                                     echo "<p><strong>Aliases:</strong></p>";
@@ -432,7 +444,7 @@ $meta_description = "A highly customisable and modular discord bot with features
                                                                 echo "</h1>";
                                                             echo '</div>';
                                                             echo '<div class="row">';
-                                                                echo '<div class="col-6" style="padding-right: 0">';
+                                                                echo '<div class="col-12 col-xl-6" style="padding-right: 0">';
                                                                     echo '<div class="card-content card-description cmd-desc">';
                                                                         echo $s_cmd["help"]["DDOC"];
                                                                     echo '</div>';
@@ -449,7 +461,7 @@ $meta_description = "A highly customisable and modular discord bot with features
                                                                         echo "</p>";
                                                                     echo '</div>';
                                                                 echo '</div>';
-                                                                echo '<div class="col-6">';
+                                                                echo '<div class="col-12 col-xl-6">';
                                                                     if ($s_cmd["help"]["ALAS"] != []) {
                                                                         echo '<div class="card-content card-description cmd-desc">';
                                                                             echo "<p><strong>Aliases:</strong></p>";
