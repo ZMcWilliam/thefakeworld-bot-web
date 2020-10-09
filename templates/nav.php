@@ -11,7 +11,7 @@
         <a class="nav-link" href="/"><i class="fas fa-home"></i> Home <span class="sr-only">(current)</span></a>
       </li>
       <li class="nav-item <?php if ($nav_tab == "docs") { echo "active"; } ?>">
-        <a class="nav-link" href="/docs" data-toggle="tooltip" data-placement="bottom" title="Coming Soon..."><i class="fas fa-book"></i> Docs</a>
+        <a class="nav-link" href="/docs"><i class="fas fa-book"></i> Docs</a>
       </li>
       <li class="nav-item <?php if ($nav_tab == "leaderboard") { echo "active"; } ?>">
         <a class="nav-link" href="/leaderboard"><i class="fas fa-trophy"></i> Leaderboard</a>

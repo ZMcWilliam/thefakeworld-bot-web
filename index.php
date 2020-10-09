@@ -247,7 +247,10 @@ $meta_description = "A highly customisable and modular discord bot with features
                                 $bot_data = json_decode(get_bot_data(), true);
                                 echo "<center><p class='subtitle'>Serving <span id='data_members'>" . $bot_data["members"] . "</span> members in <span id='data_guilds'>" . $bot_data["guilds"] . "</span> servers</p></center>"
                             ?>
-                            <a href="/invite" target="_blank" class="btn btn-block rounded-pill invitebtn"><i class="fas fa-link"></i> Invite</a>
+                            <div class="row">
+                                <div class="col-6"><a href="/invite" target="_blank" class="btn btn-block rounded-pill invitebtn"><i class="fas fa-link"></i> Invite</a></div>
+                                <div class="col-6"><a href="/docs" target="_blank" class="btn btn-block rounded-pill invitebtn"><i class="fas fa-book"></i> Docs</a></div>
+                            </div>
                             <div class="headerbreak" style="margin-top: 100px"></div>
                         </div>
                     </div>
