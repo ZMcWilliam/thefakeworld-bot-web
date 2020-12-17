@@ -1,5 +1,7 @@
 <?php
 
+include $_SERVER['DOCUMENT_ROOT'] . "/templates/global.php";
+
 $nav_text = "TheFakeWorld Bot • Privacy Policy";
 $nav_tab = "privacy";
 $head_title = "TheFakeWorld Bot • Privacy Policy";

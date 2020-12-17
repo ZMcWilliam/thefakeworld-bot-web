@@ -1,6 +1,7 @@
 <?php
 
-include $_SERVER['DOCUMENT_ROOT'] . '/templates/functions.php';
+include $_SERVER['DOCUMENT_ROOT'] . "/templates/global.php";
+
 $nav_text = "TheFakeWorld Bot";
 $nav_tab = "index";
 $head_title = "TheFakeWorld Bot";

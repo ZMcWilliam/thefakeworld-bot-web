@@ -1,5 +1,6 @@
 <?php
 
+include $_SERVER['DOCUMENT_ROOT'] . "/templates/global.php";
 $nav_text = "TheFakeWorld Bot • Discord";
 $nav_tab = "discord";
 $head_title = "TheFakeWorld Bot • Discord";

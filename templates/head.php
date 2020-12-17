@@ -1,9 +1,3 @@
-<?php
-
-include $_SERVER['DOCUMENT_ROOT'] . '/templates/functions.php';
-
-?>
-
 <script async src="https://www.googletagmanager.com/gtag/js?id=UA-162956288-2"></script>
 <script>
   window.dataLayer = window.dataLayer || [];
@@ -45,8 +39,8 @@ echo stripos($_SERVER['SERVER_PROTOCOL'],'https')===0 ? '<meta http-equiv="Conte
 
 <link rel="stylesheet" href="https://use.fontawesome.com/releases/v5.11.2/css/all.css">
 <link rel="stylesheet" href="https://fonts.googleapis.com/css?family=Poppins:700|Roboto&display=swap">
-<link rel="stylesheet" href="css/bootstrap.min.css">
-<link rel="stylesheet" href="css/mdb.min.css">
+<link rel="stylesheet" href="/css/bootstrap.min.css">
+<link rel="stylesheet" href="/css/mdb.min.css">
 
 <script type="application/ld+json">
 {
@@ -56,3 +50,22 @@ echo stripos($_SERVER['SERVER_PROTOCOL'],'https')===0 ? '<meta http-equiv="Conte
   "logo": "https://bot.thefakeworld.net/img/Logo.png"
 }
 </script>
+
+<style>
+.button_slide {
+  color: #FFF;
+  font-weight: 500;
+  border: 2px solid #7289DA;
+  border-radius: 5px;
+  display: inline-block;
+  cursor: pointer;
+  box-shadow: inset 0 0 0 0 #7289DA;
+  -webkit-transition: ease-out 0.4s;
+  -moz-transition: ease-out 0.4s;
+  transition: ease-out 0.4s;
+}
+
+.button_slide:hover {
+  box-shadow: inset 400px 0 0 0 #7289DA;
+}
+</style>

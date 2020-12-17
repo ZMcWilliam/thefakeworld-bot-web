@@ -1,5 +1,7 @@
 <?php
 
+include $_SERVER['DOCUMENT_ROOT'] . "/templates/global.php";
+
 $nav_text = "TheFakeWorld Bot • Plus";
 $nav_tab = "plus";
 $head_title = "TheFakeWorld Bot • Plus";

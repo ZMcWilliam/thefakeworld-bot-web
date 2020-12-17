@@ -1,5 +1,6 @@
 <?php
 
+include $_SERVER['DOCUMENT_ROOT'] . "/templates/global.php";
 $nav_text = "TheFakeWorld Bot • Leaderboard";
 $nav_tab = "leaderboard";
 $head_title = "TheFakeWorld Bot • Leaderboard";
