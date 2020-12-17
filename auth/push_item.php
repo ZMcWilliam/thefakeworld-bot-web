@@ -1,7 +1,7 @@
 <?php
 include $_SERVER['DOCUMENT_ROOT'] . '/templates/functions.php';
 
-$db = get_bot_db();
+$db = get_bot_high_db();
 
     if (isset($_POST['is_bug'])) {
         $origin = "web";
