@@ -16,7 +16,7 @@ $invitelink = "https://discord.com/oauth2/authorize?client_id=398344371201769473
 <html>
 <head>
     <?php include($_SERVER['DOCUMENT_ROOT'] . "/templates/head.php"); ?>
-    <meta http-equiv="refresh" content="2; URL=<?php echo $invitelink; ?>">
+    <!-- <meta http-equiv="refresh" content="2; URL=<?php echo $invitelink; ?>"> -->
     <style>
         body {
             font-family: whitney,Helvetica Neue,Helvetica,Arial,sans-serif;
@@ -160,8 +160,8 @@ $invitelink = "https://discord.com/oauth2/authorize?client_id=398344371201769473
         <div class="container">
             <div class="container header" style="padding-top: 15px">
                 <div class="row justify-content-center">
-                    <div class="row align-items-center">
-                        <div class="card card-cascade wider reverse" style="width: 100%">
+                    <div class="row justify-content-center">
+                        <div class="card card-cascade wider reverse col-lg-6 col-12">
                           <div class="card-body card-body-cascade text-center">
                             <h4 class="card-title"><strong>Redirecting to Discord</strong></h4>
                             <p class="card-text">If you are not automatically redirected, <a href="<?php echo $invitelink; ?>">Please click here</a></p>

@@ -3,7 +3,10 @@
     <div class="row">
       <div class="col-md-12 col-sm-12 col-lg-4 col-xl-6 mt-md-0 mt-3">
         <h5 class="text-uppercase" style="color: #86acff">TheFakeWorld Bot</h5>
-        <p style="color: #DDD">TheFakeWorld Bot is a highly customisable and modular discord bot with features such as giveaways, profiles, sticky roles, and a welcoming system.</p>
+        <p style="color: #DDD">
+          TheFakeWorld Bot is a highly customisable and modular discord bot with features such as giveaways, profiles, sticky roles, and a welcoming system.
+          <?php if (isset($start_time)) { echo "<br><span style='color: #BBB'>Load Time: " . number_format(microtime(true) - $start_time, 2) . "s</span>"; } ?>
+        </p>
 
       </div>
       <div class="col-md-12 col-sm-12 col-lg-6 col-xl-6 mb-md-0 mb-3 ml-auto text-right">

@@ -116,6 +116,12 @@ $meta_description = "A highly customisable and modular discord bot with features
                 font-size: 1.1rem;
             }
         }
+        @media (max-width: 410px) {
+            .zpad-sm {
+                padding-left: 0px;
+                padding-right: 0px;
+            }
+        }
         strong {
             font-weight: 600;
         }
@@ -135,7 +141,7 @@ $meta_description = "A highly customisable and modular discord bot with features
             font-family: poppins;
         }
         .ldb-table {
-            color: #DDDDDD;
+            color: #DDDDDD !important;
         }
         .ldb-table td, .ldb-table th {
             border-top: 0 !important;
@@ -156,6 +162,61 @@ $meta_description = "A highly customisable and modular discord bot with features
             max-width: 20px;
             margin-right: 10px;
         }
+        tbody, td, tfoot, th, thead, tr {
+            border: none;
+        }
+
+
+        .l-table {
+            width: 100%;
+            margin-bottom: 1rem;
+            color: #212529;
+        }
+
+        .l-table-striped tbody tr:nth-of-type(odd) {
+            background-color: rgba(0,0,0,.05);
+        }
+
+        table.l-table-sm th, table.l-table-sm td {
+            padding-top: .6rem;
+            padding-bottom: .6rem;
+        }
+
+        .l-table-sm td, .l-table-sm th {
+            padding: .3rem;
+        }
+        .l-table td, .l-table th {
+            padding: .75rem;
+            vertical-align: top;
+            border-top: 1px solid #dee2e6;
+        }
+
+        .l-table-striped tbody tr:nth-of-type(odd) {
+            background-color: rgba(0,0,0,.05);
+        }  
+        
+        table.l-table-sm th, table.l-table-sm td {
+            padding-top: .6rem;
+            padding-bottom: .6rem;
+        }
+
+        table.l-table-sm th, table.l-table-sm td {
+            padding-top: .6rem;
+            padding-bottom: .6rem;
+        }
+
+        .l-table-sm td, .l-table-sm th {
+            padding: .3rem;
+        }
+        .l-table td, .l-table th {
+            padding: .75rem;
+            vertical-align: top;
+            border-top: 1px solid #dee2e6;
+        }
+        table td {
+            font-size: .9rem;
+            font-weight: 300;
+        }
     </style>
 </head>
 
@@ -175,8 +236,13 @@ $meta_description = "A highly customisable and modular discord bot with features
             foreach ($l_list as $l_user) {
                 $u += 1;
                 echo "<tr>";
+                    // echo "<td>" . $u . ".</td>";
+                    // echo "<td></td>";
+                    // echo "<td>" . clean($l_user["name"]) . "</td>";
+                    // echo "<td>" . $l_user["amount"] . "</td>";
+
                     echo "<td class='cf' style='width: 1px'>" . $u . ".</td>";
-                    echo "<td><img src='" . $l_user["avatar"] . "' class='rounded-circle img-fluid ldb-img' onerror='this.onerror=null; this.src=\"/img/noavatar.png\"'></td>";
+                    echo "<td style='width: 1px; padding-left: 0px; padding-right: 0px;'><img src='" . $l_user["avatar"] . "' class='rounded-circle img-fluid ldb-img' onerror='this.onerror=null; this.src=\"/img/noavatar.png\"'></td>";
                     echo "<td>" . clean($l_user["name"]) . "</td>";
                     echo "<td style='width: 1px; text-align: right' class='cl'><strong>" . $l_user["amount"] . "</strong></td>";
                 echo "</tr>";
@@ -197,8 +263,8 @@ $meta_description = "A highly customisable and modular discord bot with features
     			</div>
     		</div>
     	</div>
-    	<div class="container mx-auto" style="padding-top: 6%;">
-    		<div class="container header mx-auto" style="padding-top: 15px; width: 100%">
+    	<div class="container mx-auto zpad-sm" style="padding-top: 6%;">
+    		<div class="container header mx-auto zpad-sm" style="padding-top: 15px; width: 100%">
     			<div class="row align-items-center mx-auto" style="width: 100%;">
     				<div class="container ldb mx-auto">
     					<div class="row">
@@ -206,7 +272,7 @@ $meta_description = "A highly customisable and modular discord bot with features
     							<div class="card" style="margin-bottom: 40px;">
     								<div class="card-content">
                                         <h1 class="ldb-title">Commands Used</h1>
-                                        <table class="table table-striped table-sm ldb-table">
+                                        <table class="l-table l-table-striped l-table-sm ldb-table">
                                           <tbody>
                                             <?php get_leaderboard($l_uses); ?>
                                           </tbody>
@@ -218,7 +284,7 @@ $meta_description = "A highly customisable and modular discord bot with features
     							<div class="card" style="margin-bottom: 40px;">
     								<div class="card-content">
                                         <h1 class="ldb-title">Total Bread</h1>
-                                        <table class="table table-striped table-sm ldb-table">
+                                        <table class="l-table l-table-striped l-table-sm ldb-table">
                                           <tbody>
                                             <?php get_leaderboard($l_bread); ?>
                                           </tbody>
@@ -230,7 +296,7 @@ $meta_description = "A highly customisable and modular discord bot with features
     							<div class="card" style="margin-bottom: 40px;">
     								<div class="card-content">
                                         <h1 class="ldb-title">Bread Sent</h1>
-                                        <table class="table table-striped table-sm ldb-table">
+                                        <table class="l-table l-table-striped l-table-sm ldb-table">
                                           <tbody>
                                             <?php get_leaderboard($l_breadsent); ?>
                                           </tbody>
@@ -242,7 +308,7 @@ $meta_description = "A highly customisable and modular discord bot with features
     							<div class="card" style="margin-bottom: 40px;">
     								<div class="card-content">
                                         <h1 class="ldb-title">Bread Recieved</h1>
-                                        <table class="table table-striped table-sm ldb-table">
+                                        <table class="l-table l-table-striped l-table-sm ldb-table">
                                           <tbody>
                                             <?php get_leaderboard($l_breadrecieved); ?>
                                           </tbody>

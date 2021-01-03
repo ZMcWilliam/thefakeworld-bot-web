@@ -192,9 +192,6 @@ $meta_description = "A highly customisable and modular discord bot with features
                 padding-right: 0 !important;
             }
         }
-        .doc-option .card-content {
-            width: 100%;
-        }
         .doc-option .active {
             background-color: #86acff;
         }
@@ -329,7 +326,7 @@ $meta_description = "A highly customisable and modular discord bot with features
     		<div class="container header mx-auto" style="padding-top: 15px; width: 100%">
     			<div class="row align-items-center mx-auto" style="width: 100%;">
     				<div class="container doc mx-auto">
-    					<div class="row">
+    					<div class="row col-xl-10 mx-auto">
                             <?php
                                 $db = get_bot_db();
                                 $data = $db->query("SELECT data FROM bot_stats WHERE id = '3'")->fetch_assoc();
@@ -343,7 +340,7 @@ $meta_description = "A highly customisable and modular discord bot with features
                                     
                                     if ($show == 1) {
                                         echo '<div class="col-12 col-sm-6 col-md-4 col-lg-4 col-xl-2 d-flex mx-auto align-items-stretch doc-option" style="padding: 0">';
-                                        echo '<button type="button" class="card btn ' . ($i == 1 ? "active" : "") . '" style="margin-bottom: 40px;" onclick="changeDoc(\'' . $category["name"] . '\')" id="dselect-' . $category["name"] . '">';
+                                        echo '<button type="button" class="card btn ' . ($i == 1 ? "active" : "") . ' align-items-center" style="margin-bottom: 40px;" onclick="changeDoc(\'' . $category["name"] . '\')" id="dselect-' . $category["name"] . '">';
                                             echo '<div class="card-content">';
                                                 // echo "<img src='https://cdn.discordapp.com/emojis/" . $category["emoji"] . "?v=1' class='img-fluid doc-img' onerror='this.onerror=null; this.style.display=\"none\"'>";
                                                 echo '<h1 class="sel-title">' . $category["name"] . '</h1>';

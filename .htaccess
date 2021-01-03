@@ -11,3 +11,19 @@ RewriteRule ^ /%1 [R=301,NE,L]
 RewriteCond %{REQUEST_FILENAME} !-d
 RewriteCond %{REQUEST_FILENAME}.php -f
 RewriteRule ^(.+?)/?$ $1.php [L]
+
+Options +FollowSymLinks
+
+RewriteBase /
+
+# Make sure it's not an actula file/dir being accessed
+RewriteCond %{REQUEST_FILENAME} !-f
+RewriteCond %{REQUEST_FILENAME} !-d
+
+# Make sure request uri does not contain the actual file 
+# name, avoiding recursive rewrite loops
+RewriteCond %{REQUEST_URI} !accessfile\.php
+
+RewriteRule ^manage/([^/\.]+)/([^/\.]+)?$ dashboard/manage.php?g=$1&p=$2 [NC,L]
+
+RewriteRule ^manage/?(.*)? /dashboard/manage?g=$1 [NC,L]

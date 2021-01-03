@@ -37,7 +37,7 @@ echo stripos($_SERVER['SERVER_PROTOCOL'],'https')===0 ? '<meta http-equiv="Conte
 <meta property="og:description" content="<?php echo $meta_description ?>">
 <meta property="og:image" content="/img/ico/android-chrome-256x256.png">
 
-<link rel="stylesheet" href="https://use.fontawesome.com/releases/v5.11.2/css/all.css">
+<link rel="stylesheet" href="https://use.fontawesome.com/releases/v5.8.2/css/all.css">
 <link rel="stylesheet" href="https://fonts.googleapis.com/css?family=Poppins:700|Roboto&display=swap">
 <link rel="stylesheet" href="/css/bootstrap.min.css">
 <link rel="stylesheet" href="/css/mdb.min.css">
@@ -68,4 +68,26 @@ echo stripos($_SERVER['SERVER_PROTOCOL'],'https')===0 ? '<meta http-equiv="Conte
 .button_slide:hover {
   box-shadow: inset 400px 0 0 0 #7289DA;
 }
+
+.navbar-dark .navbar-nav .nav-link {
+    color: hsl(0deg 0% 100%);
+}
+
+.navbar-dark .navbar-nav .nav-link:hover {
+    background-color: #464e57;
+}
+
+a:hover {
+    color: #CDCECF;
+    text-decoration: none;
+}
+
+footer a {
+    color: #bdbdbd;
+}
+nav a {
+    color: #FFFFFF;
+}
+}
+
 </style>
