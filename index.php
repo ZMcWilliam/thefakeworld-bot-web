@@ -262,42 +262,165 @@ $meta_description = "A highly customisable and modular discord bot with features
                 </div>
             </div>
         </div>
+
         <div class="container" style="padding-top: 8%">
             <div style="max-width: 1200px; margin: 0 auto; text-align: center; padding: 1em">
             	<h3 style="color: #86acff; max-width: 1200px">WHY THEFAKEWORLD?</h3>
             	<p style="margin:0 auto;max-width:800px;color: #bdbdbd">TheFakeWorld Bot is a highly customisable and modular discord bot with features such as giveaways, profiles, sticky roles, and a welcoming system. We are constantly updating the bot so keep a look out for new features!</p>
             </div>
+
             <div class="image-feature image-feature">
-            	<img src="/img/feature/sticky-roles.png" alt="Sticky Roles" class="featureimg image-feature-image">
+                <div id="carouselDashboard" class="carousel slide carousel-fade featureimg image-feature-image" data-mdb-ride="carousel">
+                  <div class="carousel-inner">
+                    <div class="carousel-item active">
+                    	<img src="/img/feature/dashboard.png" alt="Dashboard" class="featureimgcarousel">
+                    </div>
+                  </div>
+                </div>
+            	<div class="image-feature-content">
+            		<h3 class="image-feature-title">Dashboard</h3>
+            		Easily configure the bot in your server with our dashboard!<br><br>Each command on the bot can be enabled or disabled based on your servers needs, this also includes changing the permission level for a command!
+            	</div>
+            </div>
+            <center>
+                <div id="carouselDashboardMobile" class="carousel slide carousel-fade featureimg image-feature-image image-feature-imagemobile" data-mdb-ride="carousel">
+                  <div class="carousel-inner">
+                    <div class="carousel-item active">
+                        <img src="/img/feature/dashboard.png" alt="Dashboard" class="featureimgcarousel">
+                    </div>
+                  </div>
+                </div>
+            </center>
+            
+            <div class="image-feature image-feature--right">
+                <div id="carouselMusic" class="carousel slide carousel-fade featureimg image-feature-image" data-mdb-ride="carousel">
+                  <div class="carousel-inner">
+                    <div class="carousel-item active">
+                    	<img src="/img/feature/music-songs.png" alt="Music" class="featureimgcarousel">
+                    </div>
+                    <div class="carousel-item">
+                    	<img src="/img/feature/music-queue.png" alt="Music" class="featureimgcarousel">
+                    </div>
+                    <div class="carousel-item">
+                    	<img src="/img/feature/music-commands-1.png" alt="Music" class="featureimgcarousel">
+                    </div>
+                    <div class="carousel-item">
+                    	<img src="/img/feature/music-commands-2.png" alt="Music" class="featureimgcarousel">
+                    </div>
+                  </div>
+                  <a class="carousel-control-next" href="#carouselMusic" role="button" data-mdb-slide="next">
+                    <span class="carousel-control-next-icon" aria-hidden="true"></span>
+                    <span class="sr-only">Next</span>
+                  </a>
+                </div>
+            	<div class="image-feature-content">
+            		<h3 class="image-feature-title">Music</h3>
+            		One of the best music bots on discord with many music-related commands to ensure the music experience is perfect!<br><br>A fair queue system where everyone gets to hear their song! No more waiting through a really long queue before your song gets played.<br><br>Play songs from <strong>YouTube</strong>, <strong>SoundCloud</strong>, <strong>Bandcamp</strong>, <strong>Newgrounds</strong>, <strong>Spotify</strong>, and <strong>Discord</strong>!
+            	</div>
+            </div>
+            <center>
+                <div id="carouselMusicMobile" class="carousel slide carousel-fade featureimg image-feature-image image-feature-imagemobile" data-mdb-ride="carousel">
+                  <div class="carousel-inner">
+                    <div class="carousel-item active">
+                    	<img src="/img/feature/music-songs.png" alt="Music" class="featureimgcarousel">
+                    </div>
+                    <div class="carousel-item">
+                    	<img src="/img/feature/music-queue.png" alt="Music" class="featureimgcarousel">
+                    </div>
+                    <div class="carousel-item">
+                    	<img src="/img/feature/music-commands-1.png" alt="Music" class="featureimgcarousel">
+                    </div>
+                    <div class="carousel-item">
+                    	<img src="/img/feature/music-commands-2.png" alt="Music" class="featureimgcarousel">
+                    </div>
+                  </div>
+                  <a class="carousel-control-next" href="#carouselMusicMobile" role="button" data-mdb-slide="next">
+                    <span class="carousel-control-next-icon" aria-hidden="true"></span>
+                    <span class="sr-only">Next</span>
+                  </a>
+                </div>
+            </center>
+            
+            <div class="image-feature image-feature">
+                <div id="carouselModeration" class="carousel slide carousel-fade featureimg image-feature-image" data-mdb-ride="carousel">
+                  <div class="carousel-inner">
+                    <div class="carousel-item active">
+                    	<img src="/img/feature/moderation-basic.png" alt="Moderation" class="featureimgcarousel">
+                    </div>
+                  </div>
+                </div>
+            	<div class="image-feature-content">
+            		<h3 class="image-feature-title">Moderation</h3>
+            		Many moderation commands including a full moderation log to help keep your server fun and safe!<br><br>Includes a rules system where you can automate a punishment pathway based on a rule someone has broken
+            	</div>
+            </div>
+            <center>
+                <div id="carouselModerationMobile" class="carousel slide carousel-fade featureimg image-feature-image image-feature-imagemobile" data-mdb-ride="carousel">
+                  <div class="carousel-inner">
+                    <div class="carousel-item active">
+                        <img src="/img/feature/moderation-basic.png" alt="Moderation" class="featureimgcarousel">
+                    </div>
+                  </div>
+                </div>
+            </center>
+            
+            <div class="image-feature image-feature--right">
+                <div id="carouselStickyRoles" class="carousel slide carousel-fade featureimg image-feature-image" data-mdb-ride="carousel">
+                  <div class="carousel-inner">
+                    <div class="carousel-item active">
+                    	<img src="/img/feature/stickyroles.png" alt="Sticky Roles" class="featureimgcarousel">
+                    </div>
+                  </div>
+                </div>
             	<div class="image-feature-content">
             		<h3 class="image-feature-title">Sticky Roles</h3>
             		Make roles sticky so that when a user rejoins with that role, TheFakeWorld will re-add it!<br><br>Useful for protecting against mute-bypassers.
             	</div>
             </div>
-            <center><img src="/img/feature/sticky-roles.png" alt="Sticky Roles" class="featureimg image-feature-image image-feature-imagemobile"></center>
-
-
-            <div class="image-feature image-feature image-feature--right">
-            	<img src="/img/feature/custom-prefixes.png" alt="Custom Prefixes" class="featureimg image-feature-image">
+            <center>
+                <div id="carouselStickyRolesMobile" class="carousel slide carousel-fade featureimg image-feature-image image-feature-imagemobile" data-mdb-ride="carousel">
+                  <div class="carousel-inner">
+                    <div class="carousel-item active">
+                        <img src="/img/feature/stickyroles.png" alt="Sticky Roles" class="featureimgcarousel">
+                    </div>
+                  </div>
+                </div>
+            </center>
+            
+            <div class="image-feature image-feature">
+                <div id="carouselPrefixes" class="carousel slide carousel-fade featureimg image-feature-image" data-mdb-ride="carousel">
+                  <div class="carousel-inner">
+                    <div class="carousel-item active">
+                    	<img src="/img/feature/prefixes.png" alt="Custom Prefixes" class="featureimgcarousel">
+                    </div>
+                  </div>
+                </div>
             	<div class="image-feature-content">
             		<h3 class="image-feature-title">Customisable Prefixes</h3>
             		Set your own prefixes for your community to use! Have multiple bots using the same prefix? This will help!<br><br>Mentioning the bot will always work.
             	</div>
             </div>
-            <center><img src="/img/feature/custom-prefixes.png" alt="Custom Prefixes" class="featureimg image-feature-image image-feature-imagemobile"></center>
-
-
-            <div class="image-feature image-feature">
-                <div id="carouselFun" class="carousel slide featureimg image-feature-image" data-ride="carousel">
+            <center>
+                <div id="carouselPrefixesMobile" class="carousel slide carousel-fade featureimg image-feature-image image-feature-imagemobile" data-mdb-ride="carousel">
                   <div class="carousel-inner">
                     <div class="carousel-item active">
-                    	<img src="/img/feature/fun-pokemon.png" alt="Pokemon" class="featureimgcarousel">
+                        <img src="/img/feature/prefixes.png" alt="Custom Prefixes" class="featureimgcarousel">
+                    </div>
+                  </div>
+                </div>
+            </center>
+
+            <div class="image-feature image-feature--right">
+                <div id="carouselFun" class="carousel slide carousel-fade featureimg image-feature-image" data-mdb-ride="carousel">
+                  <div class="carousel-inner">
+                    <div class="carousel-item active">
+                    	<img src="/img/feature/pokemon.png" alt="Pokemon" class="featureimgcarousel">
                     </div>
                     <div class="carousel-item">
                     	<img src="/img/feature/fun-bread.png" alt="Bread" class="featureimgcarousel">
                     </div>
                   </div>
-                  <a class="carousel-control-next" href="#carouselFun" role="button" data-slide="next">
+                  <a class="carousel-control-next" href="#carouselFun" role="button" data-mdb-slide="next">
                     <span class="carousel-control-next-icon" aria-hidden="true"></span>
                     <span class="sr-only">Next</span>
                   </a>
@@ -308,40 +431,39 @@ $meta_description = "A highly customisable and modular discord bot with features
             	</div>
             </div>
             <center>
-                <div id="carouselFunMobile" class="carousel slide featureimg image-feature-image image-feature-imagemobile" data-ride="carousel">
+                <div id="carouselFunMobile" class="carousel slide carousel-fade featureimg image-feature-image image-feature-imagemobile" data-mdb-ride="carousel">
                   <div class="carousel-inner">
                     <div class="carousel-item active">
-                        <img src="/img/feature/fun-pokemon.png" alt="Pokemon" class="featureimgcarousel">
+                        <img src="/img/feature/pokemon.png" alt="Pokemon" class="featureimgcarousel">
                     </div>
                     <div class="carousel-item">
                         <img src="/img/feature/fun-bread.png" alt="Bread" class="featureimgcarousel">
                     </div>
                   </div>
-                  <a class="carousel-control-next" href="#carouselFunMobile" role="button" data-slide="next">
+                  <a class="carousel-control-next" href="#carouselFunMobile" role="button" data-mdb-slide="next">
                     <span class="carousel-control-next-icon" aria-hidden="true"></span>
                     <span class="sr-only">Next</span>
                   </a>
                 </div>
             </center>
 
-
-            <div class="image-feature image-feature image-feature--right">
-                <div id="carouselWelcomer" class="carousel slide featureimg image-feature-image" data-ride="carousel">
+            <div class="image-feature image-feature image-feature">
+                <div id="carouselWelcomer" class="carousel slide carousel-fade featureimg image-feature-image" data-mdb-ride="carousel">
                   <div class="carousel-inner">
-                    <div class="carousel-item active">
-                    	<img src="/img/feature/welcomer-welcome.png" alt="Welcomer Examples" class="featureimgcarousel">
-                    </div>
                     <div class="carousel-item">
                     	<img src="/img/feature/welcomer-examples.png" alt="Welcomer Setup" class="featureimgcarousel">
                     </div>
                     <div class="carousel-item">
-                    	<img src="/img/feature/welcomer-setup.png" alt="Welcomer Setup" class="featureimgcarousel">
+                    	<img src="/img/feature/welcomer-commands.png" alt="Welcomer Setup" class="featureimgcarousel">
+                    </div>
+                    <div class="carousel-item active">
+                    	<img src="/img/feature/welcomer-message.png" alt="Welcomer Example" class="featureimgcarousel">
                     </div>
                     <div class="carousel-item">
                     	<img src="/img/feature/autorole.png" alt="Autorole" class="featureimgcarousel">
                     </div>
                   </div>
-                  <a class="carousel-control-next" href="#carouselWelcomer" role="button" data-slide="next">
+                  <a class="carousel-control-next" href="#carouselWelcomer" role="button" data-mdb-slide="next">
                     <span class="carousel-control-next-icon" aria-hidden="true"></span>
                     <span class="sr-only">Next</span>
                   </a>
@@ -352,22 +474,22 @@ $meta_description = "A highly customisable and modular discord bot with features
             	</div>
             </div>
             <center>
-                <div id="carouselWelcomerMobile" class="carousel slide featureimg image-feature-image image-feature-imagemobile" data-ride="carousel">
+                <div id="carouselWelcomerMobile" class="carousel slide carousel-fade featureimg image-feature-image image-feature-imagemobile" data-mdb-ride="carousel">
                   <div class="carousel-inner">
-                    <div class="carousel-item active">
-                        <img src="/img/feature/welcomer-welcome.png" alt="Welcomer Examples" class="featureimgcarousel">
-                    </div>
                     <div class="carousel-item">
                         <img src="/img/feature/welcomer-examples.png" alt="Welcomer Setup" class="featureimgcarousel">
                     </div>
                     <div class="carousel-item">
-                        <img src="/img/feature/welcomer-setup.png" alt="Welcomer Setup" class="featureimgcarousel">
+                        <img src="/img/feature/welcomer-commands.png" alt="Welcomer Setup" class="featureimgcarousel">
+                    </div>
+                    <div class="carousel-item active">
+                        <img src="/img/feature/welcomer-message.png" alt="Welcomer Example" class="featureimgcarousel">
                     </div>
                     <div class="carousel-item">
                         <img src="/img/feature/autorole.png" alt="Autorole" class="featureimgcarousel">
                     </div>
                   </div>
-                  <a class="carousel-control-next" href="#carouselWelcomerMobile" role="button" data-slide="next">
+                  <a class="carousel-control-next" href="#carouselWelcomerMobile" role="button" data-mdb-slide="next">
                     <span class="carousel-control-next-icon" aria-hidden="true"></span>
                     <span class="sr-only">Next</span>
                   </a>
@@ -375,17 +497,17 @@ $meta_description = "A highly customisable and modular discord bot with features
             </center>
 
 
-            <div class="image-feature image-feature">
-                <div id="carouselGiveaways" class="carousel slide featureimg image-feature-image" data-ride="carousel">
+            <div class="image-feature image-feature--right">
+                <div id="carouselGiveaways" class="carousel slide carousel-fade featureimg image-feature-image" data-mdb-ride="carousel">
                   <div class="carousel-inner">
                     <div class="carousel-item active">
-                    	<img src="/img/feature/giveaways-create.png" alt="Giveaways" class="featureimgcarousel">
+                    	<img src="/img/feature/giveaway-example.png" alt="Giveaways" class="featureimgcarousel">
                     </div>
                     <div class="carousel-item">
-                    	<img src="/img/feature/giveaways-created.png" alt="Giveaways" class="featureimgcarousel">
+                    	<img src="/img/feature/giveaway-message.png" alt="Giveaways" class="featureimgcarousel">
                     </div>
                   </div>
-                  <a class="carousel-control-next" href="#carouselGiveaways" role="button" data-slide="next">
+                  <a class="carousel-control-next" href="#carouselGiveaways" role="button" data-mdb-slide="next">
                     <span class="carousel-control-next-icon" aria-hidden="true"></span>
                     <span class="sr-only">Next</span>
                   </a>
@@ -396,24 +518,24 @@ $meta_description = "A highly customisable and modular discord bot with features
             	</div>
             </div>
             <center>
-                <div id="carouselGiveawaysMobile" class="carousel slide featureimg image-feature-image image-feature-imagemobile" data-ride="carousel">
+                <div id="carouselGiveawaysMobile" class="carousel slide carousel-fade featureimg image-feature-image image-feature-imagemobile" data-mdb-ride="carousel">
                   <div class="carousel-inner">
                     <div class="carousel-item active">
-                        <img src="/img/feature/giveaways-create.png" alt="Giveaways" class="featureimgcarousel">
+                        <img src="/img/feature/giveaway-example.png" alt="Giveaways" class="featureimgcarousel">
                     </div>
                     <div class="carousel-item">
-                        <img src="/img/feature/giveaways-created.png" alt="Giveaways" class="featureimgcarousel">
+                        <img src="/img/feature/giveaway-message.png" alt="Giveaways" class="featureimgcarousel">
                     </div>
                   </div>
-                  <a class="carousel-control-next" href="#carouselGiveawaysMobile" role="button" data-slide="next">
+                  <a class="carousel-control-next" href="#carouselGiveawaysMobile" role="button" data-mdb-slide="next">
                     <span class="carousel-control-next-icon" aria-hidden="true"></span>
                     <span class="sr-only">Next</span>
                   </a>
                 </div>
             </center>
 
-            <div class="image-feature image-feature image-feature--right">
-                <div id="carouselProfiles" class="carousel slide featureimg image-feature-image" data-ride="carousel">
+            <div class="image-feature image-feature image-feature">
+                <div id="carouselProfiles" class="carousel slide carousel-fade featureimg image-feature-image" data-mdb-ride="carousel">
                   <div class="carousel-inner">
                     <div class="carousel-item active">
                     	<img src="/img/feature/profiles.png" alt="Profiles" class="featureimgcarousel">
@@ -422,7 +544,7 @@ $meta_description = "A highly customisable and modular discord bot with features
                     	<img src="/img/feature/leaderboard.png" alt="Leaderboards" class="featureimgcarousel">
                     </div>
                   </div>
-                  <a class="carousel-control-next" href="#carouselProfiles" role="button" data-slide="next">
+                  <a class="carousel-control-next" href="#carouselProfiles" role="button" data-mdb-slide="next">
                     <span class="carousel-control-next-icon" aria-hidden="true"></span>
                     <span class="sr-only">Next</span>
                   </a>
@@ -433,7 +555,7 @@ $meta_description = "A highly customisable and modular discord bot with features
             	</div>
             </div>
             <center>
-                <div id="carouselProfilesMobile" class="carousel slide featureimg image-feature-image image-feature-imagemobile" data-ride="carousel">
+                <div id="carouselProfilesMobile" class="carousel slide carousel-fade featureimg image-feature-image image-feature-imagemobile" data-mdb-ride="carousel">
                   <div class="carousel-inner">
                     <div class="carousel-item active">
                     	<img src="/img/feature/profiles.png" alt="Profiles" class="featureimgcarousel">
@@ -442,22 +564,35 @@ $meta_description = "A highly customisable and modular discord bot with features
                     	<img src="/img/feature/leaderboard.png" alt="Leaderboards" class="featureimgcarousel">
                     </div>
                   </div>
-                  <a class="carousel-control-next" href="#carouselProfilesMobile" role="button" data-slide="next">
+                  <a class="carousel-control-next" href="#carouselProfilesMobile" role="button" data-mdb-slide="next">
                     <span class="carousel-control-next-icon" aria-hidden="true"></span>
                     <span class="sr-only">Next</span>
                   </a>
                 </div>
             </center>
 
-
-            <div class="image-feature image-feature">
-            	<img src="/img/feature/polls.png" alt="Sticky Roles" class="featureimg image-feature-image">
+            <div class="image-feature image-feature--right">
+                <div id="carouselPolls" class="carousel slide carousel-fade featureimg image-feature-image" data-mdb-ride="carousel">
+                  <div class="carousel-inner">
+                    <div class="carousel-item active">
+                    	<img src="/img/feature/polls.png" alt="Polls" class="featureimgcarousel">
+                    </div>
+                  </div>
+                </div>
             	<div class="image-feature-content">
             		<h3 class="image-feature-title">Poll System</h3>
             		Quickly and easily create polls with up to 10 answers! Can also create a strawpoll for you (up to 30 answers)!
             	</div>
             </div>
-            <center><img src="/img/feature/polls.png" alt="Sticky Roles" class="featureimg image-feature-image image-feature-imagemobile"></center>
+            <center>
+                <div id="carouselPollsMobile" class="carousel slide carousel-fade featureimg image-feature-image image-feature-imagemobile" data-mdb-ride="carousel">
+                  <div class="carousel-inner">
+                    <div class="carousel-item active">
+                        <img src="/img/feature/polls.png" alt="Polls" class="featureimgcarousel">
+                    </div>
+                  </div>
+                </div>
+            </center>
 
             <div class="final_invite">
                 <h3>And many many more!</h3>
