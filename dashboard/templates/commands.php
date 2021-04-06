@@ -13,9 +13,12 @@ if (!isset($_GET["g"])) {
 }
 
 $servers = discord_get_guilds();
-
-if (!isset($servers[$_GET["g"]]) and ($_SESSION["user_id"] != 280618116566745088)) {
-    redirect("https://discord.com/oauth2/authorize?&client_id=398344371201769473&scope=bot&permissions=103935041&guild_id=" . $_GET["g"] . "&response_type=code&redirect_uri=http://dev.bot.thefakeworld.net/login.php");
+$valid = false;
+foreach ($servers as $svr=>$svrc) {
+    if (strval($svrc["id"]) == $_GET["g"]) {$valid = true; break; }
+}
+if (!$valid and ($_SESSION["user_id"] != 280618116566745088)) {
+    redirect("https://discord.com/oauth2/authorize?&client_id=398344371201769473&scope=bot+applications.commands&permissions=473296081&guild_id=" . $_GET["g"] . "&response_type=code&redirect_uri=https://bot.thefakeworld.net/login.php");
     die();
 }
 
@@ -224,11 +227,11 @@ function toggle_module(modulename) {
                     <div class="col-12 col-xl-6 mx-auto doc-option" style="padding-bottom: 30px">
                         <div class="row row-cols-1 row-cols-lg-2 row-cols-xl-1 row-cols-xxl-2 g-2 g-lg-3">
                             <div class="col">
-                                <div class="card card-featured card-featured-success" id="module-card-autorole">
+                                <div class="card card-featured card-featured-<?php echo ($guild_info["data"]["modules"]["autorole"]["enabled"] ? "success" : "danger"); ?>" id="module-card-autorole">
                                     <div class="card-header">
                                         Auto Role Module
                                         <div class="form-check form-switch" style="float: right">
-                                            <input class="form-check-input switch-control" type="checkbox" id="module-switch-autorole" onclick="toggle_module('autorole')" checked>
+                                            <input class="form-check-input switch-control" type="checkbox" id="module-switch-autorole" onclick="toggle_module('autorole')" <?php echo ($guild_info["data"]["modules"]["autorole"]["enabled"] ? "checked" : ""); ?>>
                                         </div>
                                     </div>
                                     <div class="card-content">
@@ -238,11 +241,11 @@ function toggle_module(modulename) {
                                 </div>
                             </div>
                             <div class="col">
-                                <div class="card card-featured card-featured-success" id="module-card-giveaways">
+                                <div class="card card-featured card-featured-<?php echo ($guild_info["data"]["modules"]["giveaways"]["enabled"] ? "success" : "danger"); ?>" id="module-card-giveaways">
                                     <div class="card-header">
                                         Giveaways Module
                                         <div class="form-check form-switch" style="float: right">
-                                            <input class="form-check-input switch-control" type="checkbox" id="module-switch-giveaways" onclick="toggle_module('giveaways')" checked>
+                                            <input class="form-check-input switch-control" type="checkbox" id="module-switch-giveaways" onclick="toggle_module('giveaways')" <?php echo ($guild_info["data"]["modules"]["giveaways"]["enabled"] ? "checked" : ""); ?>>
                                         </div>
                                     </div>
                                     <div class="card-content">
@@ -252,11 +255,11 @@ function toggle_module(modulename) {
                                 </div>
                             </div>
                             <div class="col">
-                                <div class="card card-featured card-featured-success" id="module-card-moderation">
+                                <div class="card card-featured card-featured-<?php echo ($guild_info["data"]["modules"]["moderation"]["enabled"] ? "success" : "danger"); ?>" id="module-card-moderation">
                                     <div class="card-header">
                                         Moderation Module
                                         <div class="form-check form-switch" style="float: right">
-                                            <input class="form-check-input switch-control" type="checkbox" id="module-switch-moderation" onclick="toggle_module('moderation')" checked>
+                                            <input class="form-check-input switch-control" type="checkbox" id="module-switch-moderation" onclick="toggle_module('moderation')" <?php echo ($guild_info["data"]["modules"]["moderation"]["enabled"] ? "checked" : ""); ?>>
                                         </div>
                                     </div>
                                     <div class="card-content">
@@ -266,11 +269,11 @@ function toggle_module(modulename) {
                                 </div>
                             </div>
                             <div class="col">
-                                <div class="card card-featured card-featured-success" id="module-card-sticky_roles">
+                                <div class="card card-featured card-featured-<?php echo ($guild_info["data"]["modules"]["sticky_roles"]["enabled"] ? "success" : "danger"); ?>" id="module-card-sticky_roles">
                                     <div class="card-header">
                                         Sticky Roles Module
                                         <div class="form-check form-switch" style="float: right">
-                                            <input class="form-check-input switch-control" type="checkbox" id="module-switch-sticky_roles" onclick="toggle_module('sticky_roles')" checked>
+                                            <input class="form-check-input switch-control" type="checkbox" id="module-switch-sticky_roles" onclick="toggle_module('sticky_roles')" <?php echo ($guild_info["data"]["modules"]["sticky_roles"]["enabled"] ? "checked" : ""); ?>>
                                         </div>
                                     </div>
                                     <div class="card-content">
@@ -280,11 +283,11 @@ function toggle_module(modulename) {
                                 </div>
                             </div>
                             <div class="col">
-                                <div class="card card-featured card-featured-success" id="module-card-welcomer">
+                                <div class="card card-featured card-featured-<?php echo ($guild_info["data"]["modules"]["welcomer"]["enabled"] ? "success" : "danger"); ?>" id="module-card-welcomer">
                                     <div class="card-header">
                                         Welcomer Module
                                         <div class="form-check form-switch" style="float: right">
-                                            <input class="form-check-input switch-control" type="checkbox" id="module-switch-welcomer" onclick="toggle_module('welcomer')" checked>
+                                            <input class="form-check-input switch-control" type="checkbox" id="module-switch-welcomer" onclick="toggle_module('welcomer')" <?php echo ($guild_info["data"]["modules"]["welcomer"]["enabled"] ? "checked" : ""); ?>>
                                         </div>
                                     </div>
                                     <div class="card-content">
@@ -294,11 +297,11 @@ function toggle_module(modulename) {
                                 </div>
                             </div>
                             <div class="col">
-                                <div class="card card-featured card-featured-danger" id="module-card-unflipper">
+                                <div class="card card-featured card-featured-<?php echo ($guild_info["data"]["modules"]["unflipper"]["enabled"] ? "success" : "danger"); ?>" id="module-card-unflipper">
                                     <div class="card-header">
                                         Unflipper Module
                                         <div class="form-check form-switch" style="float: right">
-                                            <input class="form-check-input switch-control" type="checkbox" id="module-switch-unflipper" onclick="toggle_module('unflipper')">
+                                            <input class="form-check-input switch-control" type="checkbox" id="module-switch-unflipper" onclick="toggle_module('unflipper')" <?php echo ($guild_info["data"]["modules"]["unflipper"]["enabled"] ? "checked" : ""); ?>>
                                         </div>
                                     </div>
                                     <div class="card-content">
@@ -316,18 +319,20 @@ function toggle_module(modulename) {
                     <div class="row row-cols-1 row-cols-sm-2 row-cols-lg-3 row-cols-xl-4 g-2 g-lg-3">
                         <?php $c = 0; foreach ($category["cmds"] as $cmd) { $c += 1; 
                             $permission_level = $cmd["help"]["PERM"]["primary"];
+                            $is_enabled = true;
                             if (isset($guild_info["data"]["settings"]["commands"][$cmd["name"]])) {
+                                $is_enabled = $guild_info["data"]["settings"]["commands"][$cmd["name"]]["enabled"];
                                 if ($guild_info["data"]["settings"]["commands"][$cmd["name"]]["perm"] != "default") {
                                     $permission_level = $guild_info["data"]["settings"]["commands"][$cmd["name"]]["perm"];
                                 }
                             }
                             ?>
                             <div class="col">
-                                <div class="card card-featured card-featured-success" id="cmd-card-<?php echo $cmd["name"]; ?>">
+                                <div class="card card-featured card-featured-<?php echo ($is_enabled ? "success" : "danger"); ?>" id="cmd-card-<?php echo $cmd["name"]; ?>">
                                     <div class="card-header">
                                         -<?php echo $cmd["name"]; ?>
                                         <div class="form-check form-switch" style="float: right">
-                                            <input class="form-check-input switch-control" type="checkbox" id="cmd-switch-<?php echo $cmd["name"]; ?>" onclick="toggle_cmd('<?php echo $cmd['name']; ?>')" checked>
+                                            <input class="form-check-input switch-control" type="checkbox" id="cmd-switch-<?php echo $cmd["name"]; ?>" onclick="toggle_cmd('<?php echo $cmd['name']; ?>')" <?php echo ($is_enabled ? "checked" : ""); ?>>
                                         </div>
                                     </div>
                                     <div class="card-content">

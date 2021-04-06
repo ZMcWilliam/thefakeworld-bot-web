@@ -8,7 +8,7 @@ $meta_title = "TheFakeWorld Bot";
 $head_description = "TheFakeWorld Bot is a highly customisable and modular discord bot with features such as giveaways, profiles, sticky roles, and a welcoming system";
 $meta_description = "A highly customisable and modular discord bot with features such as giveaways, profiles, sticky roles, and a welcoming system";
 
-$invitelink = "https://discord.com/oauth2/authorize?client_id=398344371201769473&permissions=103935041&scope=bot";
+$invitelink = "https://discord.com/oauth2/authorize?client_id=398344371201769473&permissions=473296081&scope=bot+applications.commands&redirect_uri=https%3A%2F%2Fbot.thefakeworld.net%2F&response_type=code";
 
 ?>
 
@@ -16,7 +16,7 @@ $invitelink = "https://discord.com/oauth2/authorize?client_id=398344371201769473
 <html>
 <head>
     <?php include($_SERVER['DOCUMENT_ROOT'] . "/templates/head.php"); ?>
-    <!-- <meta http-equiv="refresh" content="2; URL=<?php echo $invitelink; ?>"> -->
+    <meta http-equiv="refresh" content="2; URL=<?php echo $invitelink; ?>">
     <style>
         body {
             font-family: whitney,Helvetica Neue,Helvetica,Arial,sans-serif;

@@ -1,5 +1,5 @@
 <?php
-$bot_base = "http://localhost:8000";
+$bot_base = "http://173.214.172.36:8000";
 $bot_token = "cta0zkeqxVoXAQi87JE8iWMmqR6HSoTX";
 
 function bot_post($url, $data) {

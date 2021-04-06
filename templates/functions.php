@@ -3,11 +3,11 @@
 include $_SERVER['DOCUMENT_ROOT'] . "/templates/bot.php";
 
 function get_bot_db() {
-    $db = mysqli_connect("206.189.208.34", 'tfw_lp', '94qcCEiLGxgm', 'thefakeworld');
+    $db = mysqli_connect("173.214.172.36", 'tfw_lp', '94qcCEiLGxgm', 'thefakeworld');
     return $db;
 }
 function get_bot_high_db() {
-    $db_hp = mysqli_connect("206.189.208.34", 'tfw_hp', 'tL63qHq4c5bJ', 'thefakeworld');
+    $db_hp = mysqli_connect("173.214.172.36", 'tfw_hp', 'tL63qHq4c5bJ', 'thefakeworld');
     return $db_hp;
 }
 function get_bot_data() {

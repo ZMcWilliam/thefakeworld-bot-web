@@ -38,12 +38,23 @@ $meta_description = "A highly customisable and modular discord bot with features
             border-radius: 5px;
         }
         .background {
-            background-image: url(/img/Banner-Small.png);
             min-height: 100vh!important;
-            background-origin: padding-box;
+            padding: 5px;
+            padding-top: 0px;
             background-position: 0 0;
             background-repeat: no-repeat;
-            background-size: contain!important;
+            background-size: cover;
+            overflow: hidden;
+            position: relative;
+        }
+        .background .backgroundImage {
+            transform: translateX(-50%);
+            left: 50%;
+            position: absolute;
+            min-width: 100%;
+            display: block;
+            vertical-align: top;
+            z-index: -1;
         }
         .container {
             width: 100%;
@@ -94,16 +105,6 @@ $meta_description = "A highly customisable and modular discord bot with features
                 display: none;
             }
         }
-        @media (min-width: 950px) {
-            .background {
-                background-image: url(/img/Banner-Medium.png);
-            }
-        }
-        @media (min-width: 1100px) {
-            .background {
-                background-image: url(/img/Banner-Large.png);
-            }
-        }
         @media (min-width: 1200px) {
             .container {
                 max-width: 1140px;
@@ -116,7 +117,7 @@ $meta_description = "A highly customisable and modular discord bot with features
         }
         @media (min-width: 1530px) {
             .header {
-                padding-top: 4% !important;
+                padding-top: 3% !important;
             }
         }
 
@@ -258,17 +259,52 @@ $meta_description = "A highly customisable and modular discord bot with features
             font-size: 1rem !important;
         }
         .ptr-perks {
-            text-align: left
+            text-align: left;
+            padding-right: 5px;
         }
         .ptr-perks strong {
             font-weight: 700;
         }
+
+        .card-featured {
+        	border-top: 3px solid #33353F;
+        }
+
+        .card-featured-info {
+        	border-color: #86ACFF;
+        }
+
+        .card-featured-info .card-header {
+        	color: #86ACFF;
+        }
+
+        .doc .card {
+            color: #fefefe;
+            font-size: .875rem;
+            background-color: #343A40;
+            width: 100%;
+        }
+        .doc .card-content {
+            padding: 20px;
+        }
+        .card-content p {
+            color: #DDDDDD;
+        }
+        code {
+            color: #86ACFF;
+        }
+        span {
+            color: #86ACFF;
+            font-weight: 600;
+        }
+
     </style>
 </head>
 
 <body>
     <?php include($_SERVER['DOCUMENT_ROOT'] . "/templates/nav.php"); ?>
     <div class="background">
+        <img class="backgroundImage" src="/img/Banner-Compact.png" />
     	<div class="container">
     		<div class="container header" style="padding-top: 15px">
     			<div class="row justify-content-center">
@@ -276,15 +312,13 @@ $meta_description = "A highly customisable and modular discord bot with features
     					<div class="col text-center">
     						<h1 class="title">TheFakeWorld Plus</h1>
     						<p style="color: #FFF;" class="subtitle">If you would like to support TheFakeWorld bot and help us grow please consider supporting us on Patreon!</p>
-    						<br><br>
                             <a href="https://www.patreon.com/thefakeworld/membership" class="mx-auto"><img alt="Become a Patron" src="https://c5.patreon.com/external/logo/become_a_patron_button.png"></a>
-    						<div class="headerbreak" style="margin-top: 80px"></div>
     					</div>
     				</div>
     			</div>
     		</div>
     	</div>
-    	<div class="container mx-auto" style="padding-top: 6%;">
+    	<div class="container mx-auto" style="padding-top: 3%;">
     		<div class="container header mx-auto" style="padding-top: 15px; width: 100%">
     			<div class="row align-items-center mx-auto" style="width: 100%;">
     				<div class="container plus-features mx-auto">
@@ -292,7 +326,7 @@ $meta_description = "A highly customisable and modular discord bot with features
     						<div class="col-sm-12 col-md-12 col-lg-6 col-xl-3 d-flex align-items-stretch">
     							<div class="card" style="background-image: linear-gradient(#86acff 0%, #86acff 10%, #FFFFFF 10%); margin-bottom: 40px;">
     								<img class="card-img-top" src="/img/Patreon_1.png">
-    								<div style="background-color: #FFF">
+    								<div style="background-color: #FFF; border-radius: 15px;">
     									<div class="ptr-card">
     										<div class="ptr-cost">
     											<div class="ptr-cost-amount">$1</div>
@@ -320,7 +354,7 @@ $meta_description = "A highly customisable and modular discord bot with features
     						<div class="col-sm-12 col-md-12 col-lg-6 col-xl-3 d-flex align-items-stretch">
     							<div class="card" style="background-image: linear-gradient(#22aa66 0%, #22aa66 10%, #FFFFFF 10%); margin-bottom: 40px;">
     								<img class="card-img-top" src="/img/Patreon_2.png">
-    								<div style="background-color: #FFF">
+    								<div style="background-color: #FFF; border-radius: 15px;">
     									<div class="ptr-card">
     										<div class="ptr-cost">
     											<div class="ptr-cost-amount">$5</div>
@@ -337,7 +371,7 @@ $meta_description = "A highly customisable and modular discord bot with features
     											</ul>
     											<br>
     											<ul>
-    												<li><strong>TFW Plus&nbsp;</strong>for 1 of your servers<br><em><a href="https://bot.thefakeworld.net/plus" rel="nofollow noopener" target="_blank">https://bot.thefakeworld.net/plus<br></a></em></li>
+    												<li><strong>TFW Plus&nbsp;</strong>for 1 of your servers</li>
     											</ul>
     											<br>
     											<ul>
@@ -351,7 +385,7 @@ $meta_description = "A highly customisable and modular discord bot with features
     						<div class="col-sm-12 col-md-12 col-lg-6 col-xl-3 d-flex align-items-stretch">
     							<div class="card" style="background-image: linear-gradient(#F8EF67 0%, #F8EF67 10%, #FFFFFF 10%); margin-bottom: 40px;">
     								<img class="card-img-top" src="/img/Patreon_3.png">
-    								<div style="background-color: #FFF">
+    								<div style="background-color: #FFF; border-radius: 15px;">
     									<div class="ptr-card">
     										<div class="ptr-cost">
     											<div class="ptr-cost-amount">$12</div>
@@ -368,7 +402,7 @@ $meta_description = "A highly customisable and modular discord bot with features
     											</ul>
     											<br>
     											<ul>
-    												<li><strong>TFW Plus </strong>for 4 of your servers<br><em><a href="https://bot.thefakeworld.net/plus">https://bot.thefakeworld.net/plus</a></em></li>
+    												<li><strong>TFW Plus </strong>for 4 of your servers</li>
     											</ul>
     										</div>
     									</div>
@@ -379,7 +413,7 @@ $meta_description = "A highly customisable and modular discord bot with features
     						<div class="col-sm-12 col-md-12 col-lg-6 col-xl-3 d-flex align-items-stretch">
     							<div class="card" style="background-image: linear-gradient(#A572B2 0%, #A572B2 10%, #FFFFFF 10%); margin-bottom: 40px;">
     								<img class="card-img-top" src="/img/Patreon_4.png">
-    								<div style="background-color: #FFF">
+    								<div style="background-color: #FFF; border-radius: 15px;">
     									<div class="ptr-card">
     										<div class="ptr-cost">
     											<div class="ptr-cost-amount">$20</div>
@@ -402,10 +436,6 @@ $meta_description = "A highly customisable and modular discord bot with features
     											<ul>
     												<li><strong>Mystical </strong>rank on TheFakeWorld's Minecraft server</li>
     											</ul>
-    											<br>
-    											<ul>
-    												<li><strong>For every $2 past this tier you will receive TFW Plus for another server!</strong></li>
-    											</ul>
     										</div>
     									</div>
     								</div>
@@ -417,6 +447,7 @@ $meta_description = "A highly customisable and modular discord bot with features
     			</div>
     		</div>
     	</div>
+
     	<div class="container">
     		<div class="row justify-content-center">
     			<div class="row align-items-center">
@@ -425,38 +456,49 @@ $meta_description = "A highly customisable and modular discord bot with features
     					<br>
     					<div class="card-body text-center">
     						<div class="container plus-features">
-    							<div class="row">
-    								<div class="col-sm-12 col-md-12 col-lg-4">
-    									<div class="card">
+    							<div class="row row-cols-1 row-cols-lg-2 row-cols-xl-3 row-cols-xxl-3 g-2 g-lg-3 doc">
+    								<div class="col">
+    									<div class="card card-featured card-featured-info">
+    										<div class="card-body">
+    											<h4 class="card-title">Access to Music</h4>
+    											<p class="card-text">Get full access to TheFakeWorld's music features in your server.</p>
+                                                <ul style="text-align: left">
+                                                    <li>Access to all music commands for all of your members</li>
+                                                    <li>A max queue length of <span>500 songs</span> at a time instead of 100</li>
+                                                </ul>
+    										</div>
+    									</div>
+    									<br><br>
+    								</div>
+    								<div class="col">
+    									<div class="card card-featured card-featured-info">
+    										<div class="card-body">
+    											<h4 class="card-title">Upgraded Limits</h4>
+    											<p class="card-text">Upgraded limits for music-related commands:</p>
+                                                <ul style="text-align: left">
+                                                    <li>Queue songs up to <span>5 hours</span> instead of 30 minutes</li>
+                                                    <li>Queue up to <span>500 songs</span> at a time instead of 20</li>
+                                                    <li>Queue playlists with up to <span>1000 songs</span> instead of 15</li>
+                                                </ul>
+    										</div>
+    									</div>
+    									<br><br>
+    								</div>
+    								<div class="col">
+    									<div class="card card-featured card-featured-info">
     										<div class="card-body">
     											<h4 class="card-title">Exclusive Badges</h4>
-    											<p class="card-text">A special badge on your profile and server info</p>
+    											<p class="card-text">Special badges across different places on the bot</p>
+                                                <ul style="text-align: left">
+                                                    <li>A special badge to show your support on your <code>-profile</code></li>
+                                                    <li>A special badge to show your support on <code>-serverinfo</code></li>
+                                                </ul>
     										</div>
     									</div>
     									<br><br>
     								</div>
-    								<div class="col-sm-12 col-md-12 col-lg-4">
-    									<div class="card">
-    										<div class="card-body">
-    											<h4 class="card-title">Customisation</h4>
-    											<p class="card-text">Customise your embed color when using commands</p>
-    										</div>
-    									</div>
-    									<br><br>
-    								</div>
-    								<div class="col-sm-12 col-md-12 col-lg-4">
-    									<div class="card">
-    										<div class="card-body">
-    											<h4 class="card-title">Support Server Perks</h4>
-    											<p class="card-text">Gain access to an exclusive donators channel and have show seperately in the list of members!</p>
-    										</div>
-    									</div>
-    									<br><br>
-    								</div>
-    							</div>
-    							<div class="row">
-    								<div class="col-sm-12 col-md-12 col-lg-4">
-    									<div class="card">
+    								<div class="col">
+    									<div class="card card-featured card-featured-info">
     										<div class="card-body">
     											<h4 class="card-title">Lowered Cooldowns</h4>
     											<p class="card-text">On commands which have a cooldown, timers will be a third of what they were!</p>
@@ -464,8 +506,17 @@ $meta_description = "A highly customisable and modular discord bot with features
     									</div>
     									<br><br>
     								</div>
-    								<div class="col-sm-12 col-md-12 col-lg-4">
-    									<div class="card">
+    								<div class="col">
+    									<div class="card card-featured card-featured-info">
+    										<div class="card-body">
+    											<h4 class="card-title">Support Server Perks</h4>
+    											<p class="card-text">Gain access to an exclusive donators channel and have show seperately in the list of members!</p>
+    										</div>
+    									</div>
+    									<br><br>
+    								</div>
+    								<div class="col">
+    									<div class="card card-featured card-featured-info">
     										<div class="card-body">
     											<h4 class="card-title">Priority Support</h4>
     											<p class="card-text">We will try to get to your questions as soon as we can!<br>Our main focus is to ensure everyone is happy</p>
@@ -473,11 +524,29 @@ $meta_description = "A highly customisable and modular discord bot with features
     									</div>
     									<br><br>
     								</div>
-    								<div class="col-sm-12 col-md-12 col-lg-4">
-    									<div class="card">
+    								<div class="col">
+    									<div class="card card-featured card-featured-info">
     										<div class="card-body">
     											<h4 class="card-title">Mystical Rank</h4>
     											<p class="card-text">Supporters of $20 per month will get the Mystical rank on our Minecraft server!</p>
+    										</div>
+    									</div>
+    									<br><br>
+    								</div>
+    								<div class="col">
+    									<div class="card card-featured card-featured-info">
+    										<div class="card-body">
+    											<h4 class="card-title">Beta Access</h4>
+    											<p class="card-text">Get access to beta test some features when we are working on them</p>
+    										</div>
+    									</div>
+    									<br><br>
+    								</div>
+    								<div class="col">
+    									<div class="card card-featured card-featured-info">
+    										<div class="card-body">
+    											<h4 class="card-title">Customisation</h4>
+    											<p class="card-text">Customise your embed color when using commands</p>
     										</div>
     									</div>
     									<br><br>

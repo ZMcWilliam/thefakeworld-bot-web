@@ -13,9 +13,12 @@ if (!isset($_GET["g"])) {
 }
 
 $servers = discord_get_guilds();
-
-if (!isset($servers[$_GET["g"]]) and ($_SESSION["user_id"] != 280618116566745088)) {
-    redirect("https://discord.com/oauth2/authorize?&client_id=398344371201769473&scope=bot&permissions=103935041&guild_id=" . $_GET["g"] . "&response_type=code&redirect_uri=http://dev.bot.thefakeworld.net/login.php");
+$valid = false;
+foreach ($servers as $svr=>$svrc) {
+    if (strval($svrc["id"]) == $_GET["g"]) {$valid = true; break; }
+}
+if (!$valid and ($_SESSION["user_id"] != 280618116566745088)) {
+    redirect("https://discord.com/oauth2/authorize?&client_id=398344371201769473&scope=bot+applications.commands&permissions=473296081&guild_id=" . $_GET["g"] . "&response_type=code&redirect_uri=https://bot.thefakeworld.net/login.php");
     die();
 }
 

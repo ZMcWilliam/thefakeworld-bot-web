@@ -5,7 +5,6 @@
         <h5 class="text-uppercase" style="color: #86acff">TheFakeWorld Bot</h5>
         <p style="color: #DDD">
           TheFakeWorld Bot is a highly customisable and modular discord bot with features such as giveaways, profiles, sticky roles, and a welcoming system.
-          <?php if (isset($start_time)) { echo "<br><span style='color: #BBB'>Load Time: " . number_format(microtime(true) - $start_time, 2) . "s</span>"; } ?>
         </p>
 
       </div>

@@ -18,7 +18,7 @@
         <a class="nav-link" href="/docs"><i class="fas fa-book"></i> Docs</a>
       </li>
       <li class="nav-item <?php if ($nav_tab == "leaderboard") { echo "active"; } ?>">
-        <a class="nav-link" href="/leaderboard"><i class="fas fa-trophy"></i> Leaderboard</a>
+        <a class="nav-link" href="/leaderboard"><i class="fas fa-trophy"></i> Stats</a>
       </li>
       <li class="nav-item <?php if ($nav_tab == "invite") { echo "active"; } ?>">
         <a class="nav-link" href="/invite" target="_blank"><i class="fas fa-link"></i> Invite</a>
