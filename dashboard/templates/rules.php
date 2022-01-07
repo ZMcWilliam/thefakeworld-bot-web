@@ -145,7 +145,7 @@ if (!$guild_info["data"]["modules"]["moderation"]["enabled"]) {
                                             var offence_number = offences.length + 1;
                                             
                                             punishment_offence_group.innerHTML += '<li id="punishment_offence_1" style="border-left: 3px solid #' + offence_color + '" class="list-group-item list-group-item-darker d-flex justify-content-between align-items-center"><span>' + offence_name + '</span><div><small class="text-muted">Offence ' + offence_number + '</small></div></li>';
-                                            offences.push([type, duration]);
+                                            offences.push([type, duration*60]);
                                         }
                                     </script>
                                     <div class="col-xxxl-10 col-12">
