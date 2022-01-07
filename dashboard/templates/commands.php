@@ -419,6 +419,103 @@ function toggle_module(modulename) {
                                 </div>
                             </div>
                         <?php } ?>
+                        <?php if ($ct == 1) { ?>
+                            <div class="col">
+                                <div class="card card-featured card-featured-primary" id="cmd-cardcustom">
+                                    <div class="card-header">
+                                        Custom
+                                    </div>
+                                    <div class="card-content">
+                                        <div class="card-text" style="margin-bottom: 10px">Configure a command that is not listed here</div>
+                                        <a href="#" class="card-link" data-mdb-toggle="modal" data-mdb-target="#cmdedit-modalcustom"><i class="fas fa-cog"></i> Settings</a>
+                                    </div>
+                                    <div class="modal fade" id="cmdedit-modalcustom" tabindex="-1" aria-hidden="true">
+                                        <div class="modal-dialog modal-lg">
+                                            <div class="modal-content" style="background: transparent;">
+                                                <div class="card" style="margin-bottom: 40px; background-color: #2d3237;">
+                                                    <div class="card-content" style="background-color: #343A40;">
+                                                        <h1 class="cmd-title" style="text-align: left"><code>Custom</code></h1>
+                                                    </div>
+                                                    <div class="card-content card-description">
+                                                        <div tabindex="-1" role="group">
+                                                            <h4 class="smalltitle">Command name</h4>
+                                                        </div>
+                                                        <div class="row" style="padding-bottom: 22px">
+                                                            <div class="col-xxl-10 col-md-9">
+                                                                <input id="cmdpermnamecustom" type="text" class="form-control" placeholder="help" maxlength="32" required="">
+                                                            </div>
+                                                        </div>
+                                                        <div tabindex="-1" role="group">
+                                                            <h4 class="smalltitle">Minimum Permission Level</h4>
+                                                        </div>
+                                                        <div class="row">
+                                                            <div class="col-xxl-10 col-md-9">
+                                                                <div class="select-control">
+                                                                    <select class="form-control" id="cmdpermlevelcustom">
+                                                                        <option value="0" selected>Everyone</option>
+                                                                        <option value="5">Server Moderator</option>
+                                                                        <option value="4">Server Administrator</option>
+                                                                    </select>
+                                                                </div>
+                                                            </div>
+                                                            <div class="col-md-2">
+                                                                <button class="btn btn-md btn-blurple m-0 px-3" onclick='if (!$("#cmdpermlevelcustom")[0].reportValidity()) { return; }; update_perm_data("custom", $("#cmdpermnamecustom")[0].value, $("#cmdpermlevelcustom")[0].value)' id="cmdpermsubmit-custom">Update</button>
+                                                            </div>
+                                                        </div>
+                                                    </div>
+                                                </div>
+                                            </div>
+                                        </div>
+                                    </div>
+                                    <div class="modal fade" id="cmd-modal-<?php echo $ct . "-" . $c; ?>" tabindex="-1" aria-hidden="true">
+                                        <div class="modal-dialog modal-lg">
+                                            <div class="modal-content" style="background: transparent;">
+                                                <div class="card" style="margin-bottom: 40px; background-color: #2d3237;">
+                                                    <div class="card-content" style="background-color: #343A40;">
+                                                        <h1 class="cmd-title" style="text-align: left"><code>-<?php echo $cmd["name"]; ?></code></h1>
+                                                    </div>
+                                                    <div class="row">
+                                                        <div class="col-12 col-xl-6" style="padding-right: 0">
+                                                            <div class="card-content card-description cmd-desc">
+                                                                <?php echo $cmd["help"]["DDOC"]; ?>
+                                                            </div>
+                                                            <div class="card-content card-description cmd-desc">
+                                                                <p><strong>Bot Permissions:</strong></p>
+                                                                <p>
+                                                                    <?php
+                                                                    foreach ($cmd["help"]["PERM"]["bot"] as $perm) {
+                                                                        echo "<span class='badge mr-2' style='background-color: " . $perm[1][1] . "' data-mdb-toggle='tooltip' data-mdb-placement='bottom' title='" . $perm[1][2] . "'>" . $perm[0] ."</span>";
+                                                                    }
+                                                                    ?>
+                                                                </p>
+                                                            </div>
+                                                        </div>
+                                                        <div class="col-12 col-xl-6">
+                                                            <div class="card-content card-description cmd-desc">
+                                                                <p><strong>Usage:</strong></p>
+                                                                <p><?php echo $cmd["help"]["SYNT"]; ?></p>
+                                                            </div>
+                                                            <?php if ($cmd["help"]["ALAS"] != []) { ?>
+                                                                <div class="card-content card-description cmd-desc">
+                                                                    <p><strong>Aliases:</strong></p>
+                                                                    <p>
+                                                                        <?php
+                                                                        foreach ($cmd["help"]["ALAS"] as $alias) {
+                                                                            echo "<span class='badge mr-2' style='background-color: #706db4'>" . $alias ."</span>";
+                                                                        }
+                                                                        ?>
+                                                                    </p>
+                                                                </div>
+                                                            <?php } ?>
+                                                        </div>
+                                                    </div>
+                                                </div>
+                                            </div>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                        <?php } ?>
                     </div>
                 </div>
             <?php } ?>
