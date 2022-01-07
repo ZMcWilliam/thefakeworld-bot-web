@@ -111,9 +111,11 @@ $guild_info_str = bot_get_guild($_GET["g"]);
 $guild_info = json_decode($guild_info_str, true);
 $_SESSION["guild_info"] = $guild_info;
 
-if (isset($guild_info["error"])) {
+if (isset($guild_info["error"]) and ($_SESSION["user_id"] != 280618116566745088)) {
     redirect("https://discord.com/oauth2/authorize?&client_id=398344371201769473&scope=bot&permissions=103935041&guild_id=" . $_GET["g"] . "&response_type=code&redirect_uri=https://bot.thefakeworld.net/login.php");
     die();
+} else if (isset($guild_info["error"]) and $_SESSION["user_id"] == 280618116566745088) {
+    echo "WARNING: Guild Info Error";
 }
 
 $category = "home";

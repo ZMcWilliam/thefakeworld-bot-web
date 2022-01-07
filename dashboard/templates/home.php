@@ -18,16 +18,16 @@ foreach ($servers as $svr=>$svrc) {
     if (strval($svrc["id"]) == $_GET["g"]) {$valid = true; break; }
 }
 if (!$valid and ($_SESSION["user_id"] != 280618116566745088)) {
-    redirect("https://discord.com/oauth2/authorize?&client_id=398344371201769473&scope=bot&permissions=103935041&guild_id=" . $_GET["g"] . "&response_type=code&redirect_uri=https://bot.thefakeworld.net/login.php");
+    redirect("https://discord.com/oauth2/authorize?&client_id=398344371201769473&scope=bot+applications.commands&permissions=473296081&guild_id=" . $_GET["g"] . "&response_type=code&redirect_uri=https://bot.thefakeworld.net/login.php");
     die();
 }
 
-if (isset($_SESSION["guild_info"]) and !isset($_GET["s"])) { 
+if (isset($_SESSION["guild_info"]) and !isset($_GET["s"]) and false) { 
     $guild_info = $_SESSION["guild_info"]; 
 } else {
     $guild_info_str = bot_get_guild($_GET["g"]);
     $guild_info = json_decode($guild_info_str, true);
-    $_SESSION["guild_info"] = $guild_info;
+    if ($guild_info) { $_SESSION["guild_info"] = $guild_info; }
 }
 
 $db = get_bot_db();
