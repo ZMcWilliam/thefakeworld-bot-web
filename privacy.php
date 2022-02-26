@@ -189,18 +189,22 @@ $meta_description = "A highly customisable and modular discord bot with features
                             <li><strong>User IDs</strong>: We use this to store configuration settings for users for features such as profile settings and command usage.</li>
                             <li><strong>Channel IDs</strong>: These are not logged by default and will only be logged when a user sets a channel for a bot feature (e.g Giveaways).</li>
                             <li><strong>Role IDs</strong>: These are not logged by default and will only be logged when a user sets a role for a bot feature (e.g ModRole, AdminRole, Sticky Roles).</li>
+                            <li><strong>Message IDs</strong>: These are not logged by default and will only be logged when starboard is turned on, starboard requires this to function correctly.</li>
                             <li><strong>Command Usage</strong>: We log the number of times you use commands on the bot, this is for the displays on Profiles and the leaderboard</li>
+                            <li><strong>Messages</strong>: We do <strong>not</strong> save message content, however message content is processed so features such as the starboard can function.</li>
                         </ul>
                     </div>
     			</div>
     			<div class="row" style="width: 100%; text-align: left; padding-bottom: 30px">
                     <div class="col-sm-12 col-md-12 col-lg-6 col-xl-3 d-flex align-items-stretch">
-    				    <h5 class="h3 text-right" style="color: #FFF; width: 100%; color: #86acff">Why data is stored</h5>
+    				    <h5 class="h3 text-right" style="color: #FFF; width: 100%; color: #86acff">Why/How data is stored</h5>
                     </div>
                     <div class="col-sm-12 col-md-12 col-lg-6 col-xl-9 d-flex align-items-stretch">
     				    <ul style="color: #DDD;">
                             <li>The information is stored in order to provide you with badges and allow the bot to function correctly, Most features require some form of data storage.</li>
                             <li>All data is only stored for as long as we need it, For example, giveaways data will only be stored whilst the giveaway is active</li>
+                            <li>All data is stored in a secure database and is not accessible by anyone that does not have direct access to the bot's server</li>
+                            <li>User-related data is automatically deleted after 6 months of a user not being in any servers with the bot</li>
                         </ul>
                     </div>
     			</div>
@@ -213,7 +217,7 @@ $meta_description = "A highly customisable and modular discord bot with features
                             <li>Command usage is visible through the <strong>-leaderboard</strong> command, however this only shows the users name</li>
                             <li>Data stored for user settings is only visible by the user who stored it (when interacting with related commands)</li>
                             <li>Data stored for guild settings is only visible by users on that guild which have access to manage the bot</li>
-                            <li>Only data that is necessary will be shown, any other data is only accessible by the bot owners</li>
+                            <li>Only data that is necessary will be shown on the bot, everything else remains private</li>
                             <li>We use openweathermap.org for weather data <code>(-temp)</code>, no personal information is shared.</li>
                         </ul>
                     </div>
@@ -224,8 +228,8 @@ $meta_description = "A highly customisable and modular discord bot with features
     				</div>
                     <div class="col-sm-12 col-md-12 col-lg-6 col-xl-9 d-flex align-items-stretch">
     				    <ul style="color: #DDD;">
-                            <li>If you would like to remove your data, you can <a href="https://bot.thefakeworld.net/discord">Join the Support Server</a> and send a message to <strong>1Storm#0427</strong></li>
-                            <li>If you have any questions or concerns about the bot, you can <a href="https://bot.thefakeworld.net/discord">Join the Support Server</a> and send a message to <strong>1Storm#0427</strong>
+                            <li>If you would like to remove your data, you can <a href="https://bot.thefakeworld.net/discord">Join the Support Server</a> and send a message to <strong>ApolloTheSnek#0427</strong></li>
+                            <li>If you have any questions or concerns about the bot, you can <a href="https://bot.thefakeworld.net/discord">Join the Support Server</a> and send a message to <strong>ApolloTheSnek#0427</strong>
                             <li>For an alternative method of contact, you can send an email to <a href="mailto:support@thefakeworld.net">support@thefakeworld.net</a></li>
                         </ul>
                     </div>
