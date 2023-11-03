@@ -52,6 +52,11 @@ function discord_init($redirect_url, $client_id, $client_secret)
 # A function to get user information | (identify scope)
 function discord_get_user()
 {
+    $cachedUser = cache_get('discord_get_user');
+    if ($cachedUser !== false) {
+        return $cachedUser;
+    }
+    
     $url = $GLOBALS['base_url'] . "/api/users/@me";
     $headers = array ('Content-Type: application/x-www-form-urlencoded', 'Authorization: Bearer ' . $_SESSION['access_token']);
     $curl = curl_init();
@@ -66,11 +71,19 @@ function discord_get_user()
     $_SESSION['discrim'] = $results['discriminator'];
     $_SESSION['user_id'] = $results['id'];
     $_SESSION['user_avatar'] = $results['avatar'];
+    
+    cache_set('discord_get_user', $results);
+    return $results;
 }
 
 # A function to get user guilds | (guilds scope)
 function discord_get_guilds()
 {
+    $cachedGuilds = cache_get('discord_get_guilds');
+    if ($cachedGuilds !== false) {
+        return $cachedGuilds;
+    }
+    
     $url = $GLOBALS['base_url'] . "/api/users/@me/guilds";
     $headers = array ('Content-Type: application/x-www-form-urlencoded', 'Authorization: Bearer ' . $_SESSION['access_token']);
     $curl = curl_init();
@@ -80,12 +93,20 @@ function discord_get_guilds()
     $response = curl_exec($curl);
     curl_close($curl);
     $results = json_decode($response, true);
+    
+    cache_set('discord_get_guilds', $results);
+    
     return $results;
 }
 
 # A function to fetch information on a single guild
 function discord_get_guild($id)
 {
+    $cachedGuild = cache_get('discord_get_guild_' . $id);
+    if ($cachedGuild !== false) {
+        return $cachedGuild;
+    }
+    
     $url = $GLOBALS['base_url'] . "/api/guilds/$id";
     $headers = array ('Content-Type: application/x-www-form-urlencoded', 'Authorization: Bearer ' . $_SESSION['access_token']);
     $curl = curl_init();
@@ -95,11 +116,19 @@ function discord_get_guild($id)
     $response = curl_exec($curl);
     curl_close($curl);
     $results = json_decode($response, true);
+    
+    cache_set('discord_get_guild_' . $id, $results);
+    
     return $results;
 }
 
 function discord_get_guild_user($id)
 {
+    $cachedUser = cache_get('discord_get_guild_user_' . $id);
+    if ($cachedUser !== false) {
+        return $cachedUser;
+    }
+    
     $url = $GLOBALS['base_url'] . "/api/guilds/$id/members/" . $_SESSION["user_id"];
     $headers = array ('Content-Type: application/x-www-form-urlencoded', 'Authorization: Bearer ' . $_SESSION['access_token']);
     $curl = curl_init();
@@ -109,6 +138,9 @@ function discord_get_guild_user($id)
     $response = curl_exec($curl);
     curl_close($curl);
     $results = json_decode($response, true);
+    
+    cache_set('discord_get_guild_user_' . $id, $results);
+    
     return $results;
 }
 

@@ -119,3 +119,23 @@ function _statustext($code = 0) {
 	}
 
 }
+
+function cache_get($key) {
+    // Check if the cache exists and is still valid
+    if (isset($_SESSION['cache'][$key])) {
+        $cachedData = $_SESSION['cache'][$key];
+        $currentTime = time();
+        // Check if the cache has expired
+        if ($currentTime - $cachedData['timestamp'] < 300) { // 5 minutes * 60 seconds
+            return $cachedData['data'];
+        }
+    }
+    return false;
+}
+
+function cache_set($key, $data) {
+    $_SESSION['cache'][$key] = [
+        'timestamp' => time(),
+        'data' => $data
+    ];
+}
