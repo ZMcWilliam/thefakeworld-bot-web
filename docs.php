@@ -329,7 +329,7 @@ $meta_description = "A highly customisable and modular discord bot with features
     					<div class="row col-xl-10 mx-auto">
                             <?php
                                 $db = get_bot_db();
-                                $data = $db->query("SELECT data FROM bot_stats WHERE id = '3'")->fetch_assoc();
+                                $data = $db->query("SELECT data FROM bot_data WHERE id = 'commands'")->fetch_assoc();
                                 $categories = json_decode($data["data"], true);
                                 $i = 0;
                                 foreach ($categories as $category) {

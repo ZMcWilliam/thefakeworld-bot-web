@@ -12,12 +12,12 @@ function get_bot_high_db() {
 }
 function get_bot_data() {
     $db = get_bot_db();
-    $data = $db->query("SELECT data FROM bot_stats WHERE id = '1'")->fetch_assoc();
+    $data = $db->query("SELECT data FROM bot_data WHERE id = 'stats'")->fetch_assoc();
     return $data["data"];
 }
 function get_bot_guilds() {
     $db = get_bot_db();
-    $data = $db->query("SELECT data FROM bot_stats WHERE id = '4'")->fetch_assoc();
+    $data = $db->query("SELECT data FROM bot_data WHERE id = 'guilds'")->fetch_assoc();
     return $data["data"];
 }
 

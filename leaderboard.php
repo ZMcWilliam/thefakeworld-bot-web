@@ -224,7 +224,7 @@ $meta_description = "A highly customisable and modular discord bot with features
     <?php include($_SERVER['DOCUMENT_ROOT'] . "/templates/nav.php"); ?>
     <?php 
         $db = get_bot_db();
-        $data = $db->query("SELECT data FROM bot_stats WHERE id = '2'")->fetch_assoc();
+        $data = $db->query("SELECT data FROM bot_data WHERE id = 'leaderboard'")->fetch_assoc();
         $leaderdata = json_decode($data["data"], true);
         $l_uses = $leaderdata["uses"];
         $l_bread = $leaderdata["bread"];

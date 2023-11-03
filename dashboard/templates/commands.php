@@ -31,7 +31,7 @@ if (isset($_SESSION["guild_info"]) and !isset($_GET["s"])) {
 }
 
 $db = get_bot_db();
-$data = $db->query("SELECT data FROM bot_stats WHERE id = '3'")->fetch_assoc();
+$data = $db->query("SELECT data FROM bot_data WHERE id = 'commands'")->fetch_assoc();
 $categories = json_decode($data["data"], true);
 ?>
 
