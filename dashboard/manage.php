@@ -22,7 +22,7 @@ foreach ($servers as $svr=>$svrc) {
     }
 }
 if (!$valid and ($_SESSION["user_id"] != 280618116566745088)) {
-    redirect("https://discord.com/oauth2/authorize?&client_id=398344371201769473&scope=bot+applications.commands&permissions=473296081&guild_id=" . $_GET["g"] . "&response_type=code&redirect_uri=https://bot.thefakeworld.net/login.php");
+    redirect("https://discord.com/oauth2/authorize?&client_id=398344371201769473&scope=bot+applications.commands&permissions=473296081&guild_id=" . urlencode($_GET["g"]) . "&response_type=code&redirect_uri=https://bot.thefakeworld.net/login.php");
     die();
 }
 
@@ -91,9 +91,9 @@ if (isset($_POST["update"])) {
             if ($update == "command/toggle" && !isset($_POST["command"])) { echo $badrequest; die(); }
             if ($update == "command/permission" && !isset($_POST["command"])) { echo $badrequest; die(); }
             
-            if ($update == "module/toggle") { $update = "module/" . $_POST["module"] . "/toggle"; }
-            if ($update == "command/toggle") { $update = "command/" . $_POST["command"] . "/toggle"; }
-            if ($update == "command/permission") { $update = "command/" . $_POST["command"] . "/permission"; }
+            if ($update == "module/toggle") { $update = "module/" . rawurlencode($_POST["module"]) . "/toggle"; }
+            if ($update == "command/toggle") { $update = "command/" . rawurlencode($_POST["command"]) . "/toggle"; }
+            if ($update == "command/permission") { $update = "command/" . rawurlencode($_POST["command"]) . "/permission"; }
 
             $res = bot_post("/api/guilds/" . $_GET["g"] . "/" . $update, json_encode(array("value"=>$value, "user"=>$_SESSION["user_id"])));
         }
