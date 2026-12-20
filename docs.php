@@ -328,8 +328,7 @@ $meta_description = "A highly customisable and modular discord bot with features
     				<div class="container doc mx-auto">
     					<div class="row col-xl-10 mx-auto">
                             <?php
-                                $db = get_bot_db();
-                                $data = $db->query("SELECT data FROM bot_data WHERE id = 'commands'")->fetch_assoc();
+                                $data = Config::getBotLowDB()->query("SELECT data FROM bot_data WHERE id = 'commands'")->fetch_assoc();
                                 $categories = json_decode($data["data"], true);
                                 $i = 0;
                                 foreach ($categories as $category) {

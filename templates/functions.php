@@ -1,23 +1,14 @@
 <?php
 
+require_once dirname(__DIR__) . '/config/Config.php';
 include $_SERVER['DOCUMENT_ROOT'] . "/templates/bot.php";
 
-function get_bot_db() {
-    $db = mysqli_connect("173.214.172.36", 'tfw_lp', '94qcCEiLGxgm', 'thefakeworld');
-    return $db;
-}
-function get_bot_high_db() {
-    $db_hp = mysqli_connect("173.214.172.36", 'tfw_hp', 'tL63qHq4c5bJ', 'thefakeworld');
-    return $db_hp;
-}
 function get_bot_data() {
-    $db = get_bot_db();
-    $data = $db->query("SELECT data FROM bot_data WHERE id = 'stats'")->fetch_assoc();
+    $data = Config::getBotLowDB()->query("SELECT data FROM bot_data WHERE id = 'stats'")->fetch_assoc();
     return $data["data"];
 }
 function get_bot_guilds() {
-    $db = get_bot_db();
-    $data = $db->query("SELECT data FROM bot_data WHERE id = 'guilds'")->fetch_assoc();
+    $data = Config::getBotLowDB()->query("SELECT data FROM bot_data WHERE id = 'guilds'")->fetch_assoc();
     return $data["data"];
 }
 
@@ -31,12 +22,12 @@ function clean($data)
 function redirect($url)
 {
     if (!headers_sent())
-    {    
+    {
         header('Location: '.$url);
         exit;
         }
     else
-        {  
+        {
         echo '<script type="text/javascript">';
         echo 'window.location.href="'.$url.'";';
         echo '</script>';
@@ -59,7 +50,6 @@ function is_animated($avatar)
 	}
 }
 function _statustext($code = 0) {
-	
 	// List of HTTP status codes.
 	$statuslist = array(
 		'100' => 'Continue',
@@ -107,15 +97,11 @@ function _statustext($code = 0) {
 
 	// Determine if it exists in the array.
 	if(array_key_exists($code, $statuslist) ) {
-	
 		// Return the status text
 		return $statuslist[$code];
-	
 	} else {
-		
 		// If it doesn't exists, degrade by returning the code.
 		return $code;
-	
 	}
 
 }

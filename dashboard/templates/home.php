@@ -30,8 +30,7 @@ if (isset($_SESSION["guild_info"]) and !isset($_GET["s"]) and false) {
     if ($guild_info) { $_SESSION["guild_info"] = $guild_info; }
 }
 
-$db = get_bot_db();
-$data = $db->query("SELECT data FROM bot_data WHERE id = 'commands'")->fetch_assoc();
+$data = Config::getBotLowDB()->query("SELECT data FROM bot_data WHERE id = 'commands'")->fetch_assoc();
 $categories = json_decode($data["data"], true);
 
 ?>

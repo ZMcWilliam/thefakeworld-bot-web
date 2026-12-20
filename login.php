@@ -11,7 +11,7 @@ if (!isset($_GET['code']) OR !isset($_GET['state'])) {
     die();
 }
 
-discord_init("https://bot.thefakeworld.net/login.php", "398344371201769473", "SdeymqSVOeVQd4jDs9OprJPrEppfJ6Tt");
+discord_init("https://bot.thefakeworld.net/login.php", "398344371201769473", Config::getDiscordClientSecret());
 discord_get_user();
  
 redirect("/servers");
